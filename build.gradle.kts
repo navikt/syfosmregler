@@ -21,7 +21,7 @@ val ktfmtVersion = "0.56"
 val diagnosekoderVersion = "1.2026.0"
 val kafkaVersion = "4.3.1"
 val regulaVersion = "56"
-val kafkaClientVersion = "4.3.1"
+val kafkaClientVersion = "4.3.2"
 
 plugins {
     id("application")
