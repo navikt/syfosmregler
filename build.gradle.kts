@@ -6,27 +6,27 @@ version = "1.0.0"
 
 val javaVersion = JvmTarget.JVM_25
 
-val caffeineVersion = "3.2.2"
-val coroutinesVersion = "1.10.2"
-val jacksonVersion = "3.2.2"
+val caffeineVersion = "3.3.1"
+val coroutinesVersion = "1.11.0"
+val jacksonVersion = "3.3.1"
 val kluentVersion = "1.73"
-val ktorVersion = "3.6.0"
-val logbackVersion = "1.6.3"
+val ktorVersion = "3.6.3"
+val logbackVersion = "1.6.10"
 val logstashEncoderVersion = "9.0"
 val prometheusVersion = "0.16.0"
-val kotestVersion = "6.2.4"
-val mockkVersion = "1.14.5"
-val kotlinVersion = "2.4.10"
+val kotestVersion = "6.3.0"
+val mockkVersion = "1.14.13"
+val kotlinVersion = "2.5.0"
 val ktfmtVersion = "0.56"
 val diagnosekoderVersion = "1.2026.0"
 val kafkaVersion = "4.3.1"
 val regulaVersion = "56"
-val kafkaClientVersion = "4.3.1"
+val kafkaClientVersion = "4.4.0"
 
 plugins {
     id("application")
-    kotlin("jvm") version "2.4.10"
-    id("com.diffplug.spotless") version "8.10.1"
+    kotlin("jvm") version "2.5.0"
+    id("com.diffplug.spotless") version "8.12.0"
 }
 
 application {
